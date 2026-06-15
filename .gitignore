@@ -1,0 +1,23 @@
+# 模型检查点和数据（太大，不提交）
+*.pt
+*.npz
+*.pkl
+
+# 历史模型目录
+rl_dmc/models_v*/
+rl_dmc/bc_data*/
+az_data_v*/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 日志
+*.log
+
+# 环境和IDE
+.env
+.venv/
+.idea/
+.vscode/
